@@ -9,6 +9,7 @@ All docker related commands under the `Makefile`:
 - `build_docki`: Builds the docker image `moka-web:latest` 
 - `start_container`: Runs the image in a container `moka_reads` 
 - `stop_container`: Stops the container `moka_reads` 
+- `rm_container`: Removes the container 
 - `exec_it`: Runs the container interactively in a shell environment 
 
 
